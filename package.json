@@ -1,0 +1,16 @@
+{
+  "name": "sakura-wedding-story",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch server/index.js",
+    "test": "node --test tests/*.test.js",
+    "export:rsvps": "node --env-file-if-exists=.env server/export.js",
+    "check": "node --check public/app.js && node --check public/puppies.js && node --check public/puppy-tugs.js && node --check public/config.js && node --check server/index.js && node --check server/database.js"
+  }
+}
